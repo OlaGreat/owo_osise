@@ -1,0 +1,8 @@
+{
+  "name": "stealthpay-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node run-demo-check.mjs"
+  }
+}

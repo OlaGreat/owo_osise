@@ -1,0 +1,14 @@
+{
+  "circuitId": "stealthpay_claim",
+  "circuitVersion": "0x6e6f69722d706179726f6c6c2d7631",
+  "generatedAt": "2026-02-20T00:00:00Z",
+  "artifacts": {
+    "wasm": "stealthpay_claim.wasm",
+    "provingKey": "stealthpay_claim.proving_key",
+    "verificationKey": "stealthpay_claim.verification_key"
+  },
+  "verifier": {
+    "type": "garaga",
+    "note": "Deploy Garaga-generated Cairo verifier and set same circuitVersion in PayrollVault."
+  }
+}
